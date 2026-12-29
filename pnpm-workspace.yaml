@@ -1,2 +1,7 @@
 packages:
   - packages/*
+
+# workbox-build 7.4.1, the newest, asks for glob 11, and only glob 14 takes a minimatch with
+# its known flaws fixed. STALE.md says when to remove this.
+overrides:
+  'workbox-build@7.4.1>glob': ^14.0.2
